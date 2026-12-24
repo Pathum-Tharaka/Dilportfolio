@@ -1920,6 +1920,10 @@ html.js-ready [data-reveal].is-revealed {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .edu-card--wide {
+    grid-column: 1 / -1;
+  }
+
   .cv-banner {
     flex-direction: row;
     align-items: center;
